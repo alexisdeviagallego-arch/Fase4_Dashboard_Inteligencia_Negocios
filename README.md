@@ -53,14 +53,14 @@ El siguiente gráfico muestra el volumen de artículos publicados por año, evid
 ## 🧠 2. NLP y Evolución del Sentimiento
 
 Se evaluó la viabilidad y percepción de las prácticas sostenibles extraídas de los resúmenes científicos. La literatura clasificada presenta un sentimiento uniformemente **Positivo** a lo largo del tiempo, validando el optimismo académico frente a estas intervenciones:
-![Evolución del Sentimiento](images\sentimientos.png)
+![Evolución del Sentimiento](images/sentimientos.png)
 
 ---
 
 ## 🤖 3. Predicción de Tendencias (Machine Learning)
 
 El modelo de Regresión Lineal establece una línea de tendencia general que se estabiliza tras el pico de 2023, proyectando un nivel de publicaciones moderado y conservador para los próximos tres años (2027-2029):
-![Proyección Machine Learning](images\proyeccion-ml.png)
+![Proyección Machine Learning](images/proyeccion-ml.png)
 
 ---
 
